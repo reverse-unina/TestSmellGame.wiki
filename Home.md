@@ -3,11 +3,7 @@ The presence of test smells related to low-quality test cases is a known factor 
 
 TSGame is realized in the context of the ENACTEST Erasmus+ project (https://enactest-project.eu/) financed by the European Commission (Project Number 101055874) and by the GATT project financed by the University of Naples Federico II.
 
-1. [Main instructions to build and deploy the game](TestSmellGame/Readme.md)
-2. Game Modes
-3. Initial Configuration
-4. Game Modes
-1. Main instructions for building and deployment1. Main instructions for building and deployment
-2. Game Modes2. Game Modes
-3. Initial Configuration3. Initial Configuration
-4. Game Modes4. Game Modes
+1. [Game Modes](Game modes.md)
+2. [Initial Configuration](Initial Configuration.md)
+3. [Editing Exercises](Editing Exercises.md)
+4. [Instructions for Players](TSGame Instructions.pdf)
